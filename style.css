@@ -1,0 +1,142 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffffff, #ff7fab);
+    color: #333;
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(151, 72, 151, 0.2);
+}
+
+/* TÍTULO */
+h1 {
+    text-align: center;
+    color: #f37cca;
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* TEXTO */
+p {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* BOTÕES */
+a, button {
+    background: #fc8ab8;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+a:hover, button:hover {
+    background: #fc8ab8;
+    transform: scale(1.05);
+}
+
+/* MODALIDADES */
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+ul li {
+    list-style: none;
+    background: #e9c4dd;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* TABELAS (CARDS) */
+.tabelas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.card-tabela {
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card-tabela h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #fc8ab8;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #fc8ab8;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* FORMULÁRIO */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .tabelas {
+        flex-direction: column;
+        align-items: center;
+    }
+}

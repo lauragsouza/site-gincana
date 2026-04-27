@@ -1,0 +1,56 @@
+/* CENTRALIZAR NA TELA */
+body {
+    
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* CARD DO FORM */
+.card-form {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: left;
+}
+
+/* TÍTULO */
+.card-form h2 {
+    text-align: center;
+    color: #FF5097;
+    margin-bottom: 20px;
+}
+
+/* FORM */
+.card-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* INPUTS */
+.card-form input,
+.card-form select {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* BOTÃO */
+.card-form button {
+    margin-top: 10px;
+    background: #FF5097;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card-form button:hover {
+    background: #e13e7d;
+}
