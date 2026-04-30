@@ -46,22 +46,20 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 </head>
 <body>
 
-<img src="img/Circuito SENAI.png" alt="" class="top-banner">
 
 <header>
   <h1>Gincana SENAI</h1>
   <p></p><br>
-  <nav>
-    <a href="index.">Início</a>
+  <nav style="max-width: 50%; margin:auto;">
+    <a href="index.php">Início</a>
     <a href="classificacao.php">Classificação</a>
-    
   </nav>
 </header>
 
 <section class="sobre">
     <h2>Cadastro de Jogos</h2>
 
-    <form method="POST" class="form-jogo">
+    <form style="max-width: 50%; margin:auto;" method="POST" action="classificacao.php" class="form-jogo">
 
         <label>Equipe 1</label>
         <select name="equipe1" required>
@@ -89,6 +87,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     </form>
 </section>
 
+<?php
+$arquivo = 'dados.json';
+$dados = [];
+    if (file_exists($arquivo)) {
+        $conteudo = file_get_contents($arquivo);
+        $dados = json_decode($conteudo, true) ?? [];
+    }
+?>
 <section class="sobre">
     <h2>Jogos Cadastrados</h2>
 
@@ -101,7 +107,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         </tr>
 
         <?php
-        foreach ($jogos as $jogo) {
+        foreach ($dados as $jogo) {
             echo "<tr>
                     <td>{$jogo['equipe1']}</td>
                     <td>{$jogo['equipe2']}</td>
